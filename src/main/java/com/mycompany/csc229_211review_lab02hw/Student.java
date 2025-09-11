@@ -30,7 +30,10 @@ public class Student extends Person {
 
     @Override
     public String toString() {
-        return "Name: " + getName() + "\nAge: " + getAge() + "\nGPA: " + getGPA();
+        return "Name: " + getName() +
+                "\nAge: " + getAge() +
+                "\nGPA: " + getGPA() +
+                "\nAddress: " + getAddress();
     }
 
     // Instructions:
